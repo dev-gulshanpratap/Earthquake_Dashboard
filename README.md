@@ -1,5 +1,6 @@
 # 🌍 Earthquake Data Analysis & Predictive ML Dashboard
 
+[![CI](https://github.com/dev-gulshanpratap/Earthquake_Dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-gulshanpratap/Earthquake_Dashboard/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-059669?style=flat-square)](./LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.10--3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
